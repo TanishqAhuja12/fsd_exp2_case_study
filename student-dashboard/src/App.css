@@ -1,0 +1,16 @@
+body {
+  background-color: #f4f6f8;
+}
+
+.page-title {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.card-hover {
+  transition: transform 0.3s;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+}
